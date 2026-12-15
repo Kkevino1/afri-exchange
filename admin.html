@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081a2c"><title>Administration — AFRI EXCHANGE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html"><span class="mark">A</span> AFRI <b>EXCHANGE</b></a><span class="preview">APERÇU ADMINISTRATEUR</span><a href="index.html">← Voir le site</a></header>
+<main class="wrap">
+  <div class="heading"><div><p class="eyebrow">ESPACE DE GESTION</p><h1>Tableau de bord</h1><p class="sub">Préparation de l'administration de votre plateforme.</p></div><span class="status">MODE APERÇU</span></div>
+  <div class="notice"><b>Important — version de préparation</b><p>Les réglages saisis ici sont enregistrés uniquement dans le navigateur de cet appareil. Ils ne modifient pas encore le site public et ne sont pas protégés par un compte administrateur. La connexion sécurisée et l'enregistrement partagé seront ajoutés avec la base de données.</p></div>
+  <section class="stats"><article><small>DEVISES CONFIGURÉES</small><strong>5</strong><span>Configuration initiale</span></article><article><small>SERVICES PRÉVUS</small><strong>3</strong><span>Catalogue de démonstration</span></article><article><small>TRANSACTIONS RÉELLES</small><strong>0</strong><span>Désactivées</span></article></section>
+  <section class="panel"><div class="panel-head"><div><p class="eyebrow">PARAMÈTRES DE CHANGE</p><h2>Taux indicatifs</h2></div><span class="tag">FICTIFS · À CONFIGURER</span></div>
+  <p class="hint">Valeur de chaque devise exprimée en FCFA (XOF). Ces taux sont des exemples modifiables pour préparer le fonctionnement.</p>
+  <form id="rates-form" class="rate-grid">
+    <label>1 EUR = XOF<input name="EUR" type="number" min="0" step="0.001" value="655.957" required></label>
+    <label>1 USD = XOF<input name="USD" type="number" min="0" step="0.01" value="600" required></label>
+    <label>1 USDT = XOF<input name="USDT" type="number" min="0" step="0.01" value="600" required></label>
+    <label>1 USDC = XOF<input name="USDC" type="number" min="0" step="0.01" value="600" required></label>
+    <div class="actions"><button type="submit">Enregistrer sur cet appareil</button><button type="button" class="secondary" id="reset">Réinitialiser</button></div>
+    <p id="feedback" class="feedback" role="status"></p>
+  </form></section>
+  <section class="panel"><div class="panel-head"><div><p class="eyebrow">CATALOGUE</p><h2>Services de la plateforme</h2></div></div>
+  <div class="service-list"><article><span class="symbol">€</span><div><b>Change de devises</b><small>EUR, USD et XOF — présentation en démonstration</small></div><span class="state">À configurer</span></article><article><span class="symbol green">₮</span><div><b>Crypto-actifs</b><small>USDT et USDC — aucune transaction active</small></div><span class="state">Désactivé</span></article><article><span class="symbol orange">↔</span><div><b>Moyens de paiement</b><small>Intégration à étudier avec des partenaires autorisés</small></div><span class="state">À étudier</span></article></div>
+  </section>
+  <section class="panel"><div class="panel-head"><div><p class="eyebrow">PROCHAINES INTÉGRATIONS</p><h2>Administration complète</h2></div></div><div class="todo"><p>✓ Interface d'administration initiale</p><p>○ Connexion administrateur sécurisée</p><p>○ Base de données partagée pour les taux et services</p><p>○ Gestion des demandes et historique</p><p>○ Journal des modifications et rôles utilisateurs</p></div></section>
+  <footer>AFRI EXCHANGE · Espace de préparation — aucune opération financière.</footer>
+</main><script src="admin.js"></script></body></html>
