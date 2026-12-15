@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#081a2c" />
+  <meta name="description" content="AFRI EXCHANGE — prototype de démonstration de conversion et demandes d'échange." />
+  <title>AFRI EXCHANGE — Échangez simplement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-bar">MODE DÉMONSTRATION · AUCUN PAIEMENT NI TRANSFERT RÉEL</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="AFRI EXCHANGE accueil"><span class="brand-mark">A</span><span>AFRI <b>EXCHANGE</b></span></a>
+    <nav><a href="#services">Services</a><a href="#convertisseur">Convertisseur</a><a href="#fonctionnement">Comment ça marche</a></nav>
+    <a class="header-cta" href="#demande">Faire une demande <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> VOTRE PASSERELLE DE CHANGE EN AFRIQUE</div>
+        <h1>Le change devient<br><em>plus simple.</em></h1>
+        <p>Un espace clair pour simuler vos conversions et préparer vos demandes d'échange de devises et d'actifs numériques.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#convertisseur">Simuler un échange <span>→</span></a><a class="text-link" href="#fonctionnement">Découvrir le service</a></div>
+        <div class="trust-line"><span>✓</span> Prototype transparent · Côte d'Ivoire</div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration de conversion de devises">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-card card-top"><span class="coin coin-eur">€</span><div><b>EUR / XOF</b><small>Conversion devise</small></div><span class="mini-arrow">↗</span></div>
+        <div class="exchange-card">
+          <div class="exchange-card-head"><span>APERÇU DU CHANGE</span><span class="live-dot">● DÉMO</span></div>
+          <div class="currency-row"><div><small>VOUS ENVOYEZ</small><strong>100.00 <span>USDT</span></strong></div><div class="currency-icon usdt">₮</div></div>
+          <div class="swap-line"><span>↓</span></div>
+          <div class="currency-row"><div><small>VOUS RECEVEZ (SIMULATION)</small><strong>60 000 <span>FCFA</span></strong></div><div class="currency-icon xof">F</div></div>
+          <div class="card-foot"><span>Taux fictif de démonstration</span><b>Voir le calcul ↗</b></div>
+        </div>
+        <div class="floating-card card-bottom"><span class="coin coin-xof">F</span><div><b>Mobile Money</b><small>Canaux envisagés</small></div><span class="check">✓</span></div>
+        <div class="hero-glow"></div>
+      </div>
+    </section>
+
+    <section class="ticker"><span>DEVISES</span><b>EUR / XOF</b><i>•</i><b>USD / XOF</b><i>•</i><b>USDT / XOF</b><i>•</i><b>USDC / XOF</b><i>•</i><span>AFRIQUE DE L'OUEST</span></section>
+
+    <section class="section services" id="services">
+      <div class="section-heading"><div><div class="eyebrow">UN ESPACE, PLUSIEURS POSSIBILITÉS</div><h2>Les échanges,<br><em>en toute clarté.</em></h2></div><p>Une expérience pensée pour les besoins de change et de conversion des utilisateurs en Côte d'Ivoire, avec une ouverture régionale envisagée.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon purple">€</div><div class="card-number">01 / DEVISES</div><h3>Monnaies classiques</h3><p>Simulez des conversions entre FCFA, euros et dollars, avec des taux administrables dans une future version.</p><a href="#convertisseur">Simuler une conversion <span>↗</span></a></article>
+        <article class="service-card featured"><div class="service-icon green">₮</div><div class="card-number">02 / ACTIFS NUMÉRIQUES</div><h3>Crypto-actifs</h3><p>Étudiez une demande de conversion indicative autour de USDT et USDC, sous réserve du cadre réglementaire applicable.</p><a href="#convertisseur">Voir le convertisseur <span>↗</span></a></article>
+        <article class="service-card"><div class="service-icon orange">↔</div><div class="card-number">03 / CANAUX</div><h3>Moyens de paiement</h3><p>Préparez l'intégration future de moyens de paiement locaux, selon les partenaires et autorisations disponibles.</p><a href="#fonctionnement">Comprendre le parcours <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="converter-section" id="convertisseur">
+      <div class="converter-intro"><div class="eyebrow">OUTIL DE SIMULATION</div><h2>Votre conversion,<br><em>en quelques secondes.</em></h2><p>Modifiez le montant et les devises pour afficher une estimation indicative.</p><div class="note-box"><b>À savoir</b><span>Les taux affichés sont des exemples fictifs. Ils ne constituent ni une offre de change ni un cours en temps réel.</span></div></div>
+      <div class="converter">
+        <div class="converter-top"><div><b>Convertisseur AFRI</b><small>Calcul indicatif uniquement</small></div><span class="demo-pill">DÉMO</span></div>
+        <label for="amount">Vous envoyez</label>
+        <div class="input-combo"><input id="amount" type="number" min="0" step="any" value="100" inputmode="decimal"><select id="from" aria-label="Devise de départ"><option value="XOF">FCFA (XOF)</option><option value="EUR">Euro (EUR)</option><option value="USD">Dollar (USD)</option><option value="USDT">Tether (USDT)</option><option value="USDC">USD Coin (USDC)</option></select></div>
+        <button class="swap-button" id="swap" aria-label="Inverser les devises">↕</button>
+        <label for="to">Vous recevez (estimation)</label>
+        <div class="input-combo result-combo"><output id="result">—</output><select id="to" aria-label="Devise d'arrivée"><option value="USDT">Tether (USDT)</option><option value="XOF">FCFA (XOF)</option><option value="EUR">Euro (EUR)</option><option value="USD">Dollar (USD)</option><option value="USDC">USD Coin (USDC)</option></select></div>
+        <div class="rate-info"><span>Taux indicatif de démonstration</span><b id="rate">—</b></div>
+        <div class="converter-disclaimer">Simulation sans valeur contractuelle. Aucun ordre n'est exécuté.</div>
+        <a class="button button-dark full-button" href="#demande">Préparer une demande <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section steps" id="fonctionnement"><div class="section-heading"><div><div class="eyebrow">UN PARCOURS SIMPLE</div><h2>Comment ça<br><em>fonctionnera.</em></h2></div><p>Le prototype présente le parcours envisagé. Les opérations réelles ne seront ouvertes qu'après validation juridique, technique et opérationnelle.</p></div>
+      <div class="step-grid"><article><span>01</span><h3>Choisissez</h3><p>Sélectionnez les devises ou actifs concernés et renseignez un montant.</p></article><article><span>02</span><h3>Consultez</h3><p>Visualisez une estimation indicative et les informations de la demande.</p></article><article><span>03</span><h3>Préparez</h3><p>Dans la future plateforme, une demande pourra être examinée selon les procédures autorisées.</p></article></div>
+    </section>
+
+    <section class="request-section" id="demande"><div class="request-copy"><div class="eyebrow">RESTONS EN CONTACT</div><h2>Préparons<br><em>votre projet.</em></h2><p>Ce formulaire de démonstration permet uniquement de tester l'interface. Il ne déclenche aucune opération financière.</p></div><form id="request-form" class="request-form"><div class="form-title"><b>Demande de démonstration</b><span>Sans transaction réelle</span></div><label for="name">Votre nom</label><input id="name" name="name" placeholder="Nom et prénom" required maxlength="80"><label for="email">Votre adresse e-mail</label><input id="email" name="email" type="email" placeholder="vous@exemple.com" required maxlength="120"><label for="kind">Votre besoin</label><select id="kind" name="kind"><option>Conversion de devises</option><option>Conversion crypto / FCFA</option><option>Information sur le projet</option></select><button class="button button-primary full-button" type="submit">Tester le formulaire <span>→</span></button><p class="form-feedback" id="feedback" role="status"></p></form></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">A</span><span>AFRI <b>EXCHANGE</b></span></a><span>© 2026 AFRI EXCHANGE · Prototype de démonstration</span><a href="#top">Retour en haut ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
